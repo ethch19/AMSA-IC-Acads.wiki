@@ -72,7 +72,7 @@ Bell = Leave station + begin reading
 **Total time for 1 complete circuit: 144 minutes (1 hour 24 minutes)**
 
 ## Mock CPA
-The location of CPSA is normally held at Lab block 7th floor in Charing Cross hospital (CXH), or the newly built 1st floor Reynolds. The spreadsheet template includes the floor plan for 7th floor, and how to split it up into circuits.
+The location of CPA is normally held at Lab block 7th floor in Charing Cross hospital (CXH), or the newly built 1st floor Reynolds. The spreadsheet template includes the floor plan for 7th floor, and how to split it up into circuits.
 
 If your day is a Saturday, you will have to arrive EARLY (an hour before everyone, or the day before) to set up the circuits for use. If your day is a Sunday, you don't have to set up but you do have to pack up. Imperial is very strict when it comes to table arrangements, so they have to return to their original configuration for Monday.
 
