@@ -2,7 +2,7 @@
 Almost everything you should know as AMSA's Academic officer can be found here.
 This is not just for handover, you can and should look back here if you are unsure about anything during your term.
 
-# If unsure, [start from below](#roles--responsibilities)
+## If unsure, [start from below](#roles--responsibilities)
 
 # Roles & Responsibilities
 As academic officer, you will be responsible for the following, but not limited to:
