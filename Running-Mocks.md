@@ -33,7 +33,7 @@ This applies to ALL mocks, you NEED a subcommittee. This normally involves the e
 ### Mock CPSA/Finals
 The prep work for Mock CPSA/Finals is managed by ICSMSU, so we are just responsible for hosting the day. Even then, we get a lot of support from SU on the day, so this is the least of your worries. Just remember to show up on time.
 
-Sometimes, if there isn't enough people from SU to help out, then you will have to recruit a subcommittee for the day. More information about promoting or recruiting here.
+Sometimes, if there isn't enough people from SU to help out, then you will have to recruit a subcommittee for the day. More information about promoting or recruiting [here]().
 
 ### Mock CPA
 If SU is not lazy, you will be required to write 2 new sets of questions (each set for each candidate in the pair to make it fair). This is the most time-consuming task and will take up most of your time, look at the page on [question writing](https://github.com/ethch19/AMSA-IC-Acads/wiki/Question-Writing). The deadline for the questions will be by the end of January for CPA.
