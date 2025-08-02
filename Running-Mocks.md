@@ -36,9 +36,9 @@ The prep work for Mock CPSA/Finals is managed by ICSMSU, so we are just responsi
 Sometimes, if there isn't enough people from SU to help out, then you will have to recruit a subcommittee for the day. More information about promoting or recruiting here.
 
 ### Mock CPA
-If SU is not lazy, you will be required to write 2 new sets of questions (each set for each candidate in the pair to make it fair). This is the most time-consuming task and will take up most of your time, look at the section on [question writing](#question-writing). The deadline for the questions will be by the end of January for CPA.
+If SU is not lazy, you will be required to write 2 new sets of questions (each set for each candidate in the pair to make it fair). This is the most time-consuming task and will take up most of your time, look at the page on [question writing](https://github.com/ethch19/AMSA-IC-Acads/wiki/Question-Writing). The deadline for the questions will be by the end of January for CPA.
 
-You will also be responsible for sending out the allocations to both candidates and examiners. The allocation itself will/should be done by SU, so you should only concern yourself with the emailing. Look at the section on [bulk email sending](#bulk-email-sending).
+You will also be responsible for sending out the allocations to both candidates and examiners. The allocation itself will/should be done by SU, so you should only concern yourself with the emailing. Look at the page on [bulk email sending](https://github.com/ethch19/AMSA-IC-Acads/wiki/Bulk-Email-Sending).
 
 Finally, you will need to recruit your own subcommittee to 1) run the circuits, 2) cover for any examiner absences, and 3) bring pizzas. Number 3 is rather important, or else you will get very angry examiners. In terms of numbers, you need at least 2 people to run the circuits, and put as many as you can as "fills" as either examiners or patients (in case you have candidates without a partner). More information about [on the day](#on-the-day) below.
 
