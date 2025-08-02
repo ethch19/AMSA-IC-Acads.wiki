@@ -107,4 +107,6 @@ Mock OSCE is ran very similarly to mock CPA. Please refer back to [mock CPA sect
 # General Advice
 1. Make a subcommittee-wide WhatsApp GC to make communicate a lot easier
 2. Personally DM each and every one of your subcommittee (including examiners assigned by ICSMSU) to MAKE SURE THEY SHOW UP.
-3. Be firm with your decisions. Don't be vague.
+3. Create a document that outlines all the important information for the examiners, so they have an idea about what happens during the day.
+4. Be firm with your decisions. Don't be vague.
+5. Bring along friends to help out, it can be fun!
