@@ -2,7 +2,7 @@ As academic officer, you will be responsible for the following, but not limited 
 - [Mock CPA](https://github.com/ethch19/AMSA-IC-Acads/wiki/Running-Mocks#Mock-CPA)
 - [Mock OSCE](https://github.com/ethch19/AMSA-IC-Acads/wiki/Running-Mocks#Mock-OSCE)
 - [Mock CPSA/Finals](https://github.com/ethch19/AMSA-IC-Acads/wiki/Running-Mocks#mock-cpsafinals)
-- Career Series
+- [Career Series](https://github.com/ethch19/AMSA-IC-Acads/wiki/Hosting-Events#careers-talk)
 - Tutorials relevant to each year
 - _+ other stuff you proposed in your manifesto_
 
