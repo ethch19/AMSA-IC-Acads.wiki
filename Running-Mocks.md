@@ -109,7 +109,7 @@ Mock OSCE is ran very similarly to mock CPA. Please refer back to [mock CPA sect
 # Post-Mock
 Other than packing up physically, only thing left to do is send out certificates for your subcommittee and examiners.
 
-Although the examiners are recruited through ICSMSU and other societies don't send them certificates, it is just appropriate to give them the credit they deserve. Look at this page on [certificate making]().
+Although the examiners are recruited through ICSMSU and other societies don't send them certificates, it is just appropriate to give them the credit they deserve. Look at this page on [certificate making](https://github.com/ethch19/AMSA-IC-Acads/wiki/Certificate-Making).
 
 # General Advice
 1. Make a subcommittee-wide WhatsApp GC to make communicate a lot easier
